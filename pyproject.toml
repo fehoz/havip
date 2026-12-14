@@ -1,0 +1,4 @@
+[project]
+name = "havip"
+version = "0.1.0"
+description = "havip: compact http utility for redirect hop (python)"
